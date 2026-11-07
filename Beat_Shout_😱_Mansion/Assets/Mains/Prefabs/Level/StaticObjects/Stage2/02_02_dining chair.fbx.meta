@@ -3,11 +3,16 @@ guid: 867f90b24bfb0de4bbec07df9102c6e8
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_02_dining chair
+    second: {fileID: 2100000, guid: 26b2f8bc18fc52946a73c65d85b9dd40, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
