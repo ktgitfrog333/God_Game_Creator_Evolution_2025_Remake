@@ -3,11 +3,16 @@ guid: bdcf96fd2cab4f3409ef6753fb0645b7
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_15_chandelier
+    second: {fileID: 2100000, guid: 6c0395c18e50b744b91018d30215d1c8, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

@@ -3,11 +3,16 @@ guid: b8ed25afc0a45aa4d8d9a36fce05edef
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_16_door
+    second: {fileID: 2100000, guid: 5164b96c93f259546a68d2e1d4e2d78f, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

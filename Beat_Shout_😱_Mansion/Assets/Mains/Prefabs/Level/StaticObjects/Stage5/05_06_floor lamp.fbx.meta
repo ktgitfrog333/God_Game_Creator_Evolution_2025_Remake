@@ -3,11 +3,16 @@ guid: 68be0ca4c77c16a4a8c07436ccef3ff6
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_06_floor lamp
+    second: {fileID: 2100000, guid: dc126fe3334d7dd4085d62617b9df91e, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
