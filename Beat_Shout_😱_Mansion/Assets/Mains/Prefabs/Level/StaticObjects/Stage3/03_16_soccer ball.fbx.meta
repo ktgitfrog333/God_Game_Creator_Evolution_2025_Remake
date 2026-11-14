@@ -3,11 +3,16 @@ guid: e4739a8119d275542bfb061e55f91435
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_16_soccer ball
+    second: {fileID: 2100000, guid: ea6ea8b7df68ca3489e212ef7e66e715, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

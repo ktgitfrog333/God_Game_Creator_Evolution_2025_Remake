@@ -3,11 +3,16 @@ guid: 0d333d3fa28547540ba94d71284f9eb6
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_19_model airplane
+    second: {fileID: 2100000, guid: 63646a84a2f1cfc4fa124fc3f1ca8cab, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

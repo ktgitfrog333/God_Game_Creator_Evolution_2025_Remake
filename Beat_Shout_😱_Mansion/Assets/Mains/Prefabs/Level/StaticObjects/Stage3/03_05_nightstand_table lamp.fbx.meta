@@ -3,11 +3,21 @@ guid: 9d09e0766a716354aaed5de3a2c594e5
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: nightstand
+    second: {fileID: 2100000, guid: 06e995ccf40859845818907833fd3e1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: table lamp
+    second: {fileID: 2100000, guid: 69b8b3d3c5f02394dbb6ad36bd49ae9f, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

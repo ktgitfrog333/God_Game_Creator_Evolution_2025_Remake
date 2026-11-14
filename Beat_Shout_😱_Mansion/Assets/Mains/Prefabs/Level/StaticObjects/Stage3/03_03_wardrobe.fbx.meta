@@ -3,11 +3,16 @@ guid: 4e79a28aaf2906b4481fedf672b6b6fa
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_03_wardrobe
+    second: {fileID: 2100000, guid: 44d4a3ea3da52814bb9c698cfc3f1240, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
