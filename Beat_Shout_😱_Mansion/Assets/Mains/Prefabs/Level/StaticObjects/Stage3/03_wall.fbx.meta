@@ -3,11 +3,71 @@ guid: c949fef603062f54db825652c8d7a5e3
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_ceiling
+    second: {fileID: 2100000, guid: 95d087b4f4ce57247a8173ccba38cf14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_paneling
+    second: {fileID: 2100000, guid: 58696f81c45d79a49beac889130f18a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_wall
+    second: {fileID: 2100000, guid: 469ef4782fca2ed459054b6088b622e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_molding
+    second: {fileID: 2100000, guid: d0504c2cf9fa8544387dba28738fdafb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_molding.001
+    second: {fileID: 2100000, guid: 965b5c29462dc0a448ef54f94154a570, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_molding
+    second: {fileID: 2100000, guid: 14dc6ac64a0c9cf46bbc8b9503a74720, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_wall_boy
+    second: {fileID: 2100000, guid: 7186d760096dfc44db26e89c2821462e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_wall_girl
+    second: {fileID: 2100000, guid: 6452a9d2bfc874e43ac96647144abef0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream
+    second: {fileID: 2100000, guid: ab1832dba9740974bbf2a2665cc623d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream2
+    second: {fileID: 2100000, guid: 3ec31e9b40f5a1c4c81ae85fa3cf8171, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple
+    second: {fileID: 2100000, guid: cb723ea2ab997ea45a0a89fdbd15547d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple3
+    second: {fileID: 2100000, guid: 57c2a34b26c4ab84084d913a606c5e48, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
