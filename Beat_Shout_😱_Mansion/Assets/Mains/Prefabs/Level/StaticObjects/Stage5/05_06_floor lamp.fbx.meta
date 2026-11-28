@@ -9,6 +9,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: 05_06_floor lamp
     second: {fileID: 2100000, guid: dc126fe3334d7dd4085d62617b9df91e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_06_floor lamp_light
+    second: {fileID: 2100000, guid: 2891a24e6f40e5c43b8dfb5b18fb521c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 1

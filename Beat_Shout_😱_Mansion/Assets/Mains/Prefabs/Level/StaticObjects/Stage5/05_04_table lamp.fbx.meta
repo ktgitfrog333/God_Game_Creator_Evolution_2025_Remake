@@ -9,6 +9,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: 05_04_table lamp
     second: {fileID: 2100000, guid: 417c3bf5bf0bb44429492423a7e4c05d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_04_table lamp_light
+    second: {fileID: 2100000, guid: bd4a1ff03c4096145bd330aa7124544d, type: 2}
   materials:
     materialImportMode: 2
     materialName: 1
