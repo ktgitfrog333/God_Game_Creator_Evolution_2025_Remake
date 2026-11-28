@@ -12,6 +12,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: 04_11_bookshelf_paper
+    second: {fileID: 2100000, guid: 80ff2b593b017a14c9f8f2aafd3bb77e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: 04_14_bookshelf_adj1
     second: {fileID: 2100000, guid: c98df08d0dc118d4bb08fe65c9d5372a, type: 2}
   - first:
