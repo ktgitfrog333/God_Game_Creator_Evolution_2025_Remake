@@ -7,6 +7,21 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: 03_05_nightstand
+    second: {fileID: 2100000, guid: 06e995ccf40859845818907833fd3e1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_05_table lamp
+    second: {fileID: 2100000, guid: 69b8b3d3c5f02394dbb6ad36bd49ae9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_05_table lamp_light
+    second: {fileID: 2100000, guid: 8a841bff7b1e03c47a3da0a6a44164c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: nightstand
     second: {fileID: 2100000, guid: 06e995ccf40859845818907833fd3e1e, type: 2}
   - first:
