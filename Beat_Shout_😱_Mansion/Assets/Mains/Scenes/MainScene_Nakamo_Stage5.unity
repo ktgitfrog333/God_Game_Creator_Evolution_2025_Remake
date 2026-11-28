@@ -186,7 +186,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: cfcf0aacb0d21314faf50ed7cb9bcd90, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.67
+      value: 8.612
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cfcf0aacb0d21314faf50ed7cb9bcd90, type: 3}
       propertyPath: m_LocalPosition.y
@@ -358,6 +358,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 774c05c3d2feae54e92553387d2d4562, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3c379694f78eafb4eabc1432b12e0227, type: 2}
     - target: {fileID: 919132149155446097, guid: 774c05c3d2feae54e92553387d2d4562, type: 3}
       propertyPath: m_Name
       value: 05_02_1-seater sofa_1
@@ -868,7 +872,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: cfcf0aacb0d21314faf50ed7cb9bcd90, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.67
+      value: 8.612
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cfcf0aacb0d21314faf50ed7cb9bcd90, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1214,6 +1218,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 774c05c3d2feae54e92553387d2d4562, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f8bf6c40eec833445a2b6373a389016a, type: 2}
     - target: {fileID: 919132149155446097, guid: 774c05c3d2feae54e92553387d2d4562, type: 3}
       propertyPath: m_Name
       value: 05_02_1-seater sofa_2
@@ -1882,6 +1890,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 774c05c3d2feae54e92553387d2d4562, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 84032a86199ba2748bcb2ce9fd50d6de, type: 2}
     - target: {fileID: 919132149155446097, guid: 774c05c3d2feae54e92553387d2d4562, type: 3}
       propertyPath: m_Name
       value: 05_02_1-seater sofa
@@ -2174,6 +2186,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ffba508ceb04c054abb18ac987814c20, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 95d087b4f4ce57247a8173ccba38cf14, type: 2}
     - target: {fileID: 919132149155446097, guid: ffba508ceb04c054abb18ac987814c20, type: 3}
       propertyPath: m_Name
       value: 05_wall
@@ -2182,11 +2198,88 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 3993185052777576633, guid: ffba508ceb04c054abb18ac987814c20, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58696f81c45d79a49beac889130f18a4, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ffba508ceb04c054abb18ac987814c20, type: 3}
+--- !u!1001 &1269817630
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.498
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.666
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.066
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.90772367
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.3092335
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.2684224
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.09144319
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 37.625
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 32.947
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_Name
+      value: 01_spiderweb_1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
 --- !u!1001 &1284029671
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2507,6 +2600,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 87b01c87d6447e840b5736f653cddd20, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 758696218b5e1684593b81625656af28, type: 2}
     - target: {fileID: 919132149155446097, guid: 87b01c87d6447e840b5736f653cddd20, type: 3}
       propertyPath: m_Name
       value: 05_03_3-seater sofa
@@ -3621,6 +3718,79 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 35d5db1142667cb4cb558b3209c6aa14, type: 3}
+--- !u!1001 &2004343341
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.513
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.035
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.08
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.82173485
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.4774171
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.26959816
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.15537561
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -60.273
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -36.466
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0.239
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
+      propertyPath: m_Name
+      value: 01_spiderweb
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6718761899cd0424b9fd909deb6106e6, type: 3}
 --- !u!1001 &2036829120
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3815,6 +3985,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c02ae512b7a4aac409805283eeba1548, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 95d087b4f4ce57247a8173ccba38cf14, type: 2}
     - target: {fileID: 919132149155446097, guid: c02ae512b7a4aac409805283eeba1548, type: 3}
       propertyPath: m_Name
       value: 05_ceiling
@@ -3884,6 +4058,10 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 87b01c87d6447e840b5736f653cddd20, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e260b4717e29f2d4fb9a529c3d72fa0b, type: 2}
     - target: {fileID: 919132149155446097, guid: 87b01c87d6447e840b5736f653cddd20, type: 3}
       propertyPath: m_Name
       value: 05_03_3-seater sofa_2
@@ -4166,6 +4344,8 @@ SceneRoots:
   m_Roots:
   - {fileID: 833287190}
   - {fileID: 2094553572}
+  - {fileID: 2004343341}
+  - {fileID: 1269817630}
   - {fileID: 280198960}
   - {fileID: 1005317450}
   - {fileID: 264368468}
