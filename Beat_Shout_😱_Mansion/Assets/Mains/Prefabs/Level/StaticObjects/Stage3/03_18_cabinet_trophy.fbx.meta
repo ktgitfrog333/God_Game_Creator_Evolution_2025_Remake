@@ -7,6 +7,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: 03_18_cabinet
+    second: {fileID: 2100000, guid: d2a2df75093ebcd409ce42703637a8ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_18_trophy
+    second: {fileID: 2100000, guid: 30b8e269c3d9b8045a6bc06246d8d43e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: cabinet
     second: {fileID: 2100000, guid: d2a2df75093ebcd409ce42703637a8ad, type: 2}
   - first:
