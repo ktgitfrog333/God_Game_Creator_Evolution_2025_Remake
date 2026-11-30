@@ -3,11 +3,1016 @@ guid: 143fd5b1dc573ad448d7049b55602efd
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_ceiling
+    second: {fileID: 2100000, guid: 2ec3b4a4bcddc854b9ad4b955375ee32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_molding
+    second: {fileID: 2100000, guid: 060698b0f0e486f4d99711022dfc4004, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_paneling
+    second: {fileID: 2100000, guid: 9d4c637436f4b844bac3b74d2516c546, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_01_cabinet1
+    second: {fileID: 2100000, guid: 85d8fe33ccc51aa43b5e783c57429a78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_02_table lamp
+    second: {fileID: 2100000, guid: 8904b4ddee90e95469312a4d78e0767b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_02_table lamp_light
+    second: {fileID: 2100000, guid: d11225194deee69459e8eb36ce464957, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_03_cabinet2
+    second: {fileID: 2100000, guid: 1e3490c0c11e72f40ad6b0214031fdbe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_04_sidetable
+    second: {fileID: 2100000, guid: c3b0e7ef479da61489a5be23b272a2bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_05_plant_sarracenia
+    second: {fileID: 2100000, guid: 2f015f6dc187bc242a6798a68c99728a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_06_table
+    second: {fileID: 2100000, guid: cb2ccf8080f5089449e802de82973fd9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_07_chair
+    second: {fileID: 2100000, guid: d9d25c6f5811c71489fe75b5460603ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_08_plant_sansevieria
+    second: {fileID: 2100000, guid: c0816293fc950ab45ba9bf69eb864b57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_08_plant_sansevieria_leaf
+    second: {fileID: 2100000, guid: abb15895fbef4394f8a1f31b29a47d14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_09_sofa
+    second: {fileID: 2100000, guid: ea99238f41a5c674ba8e4027851e7cdb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_10_sofatable
+    second: {fileID: 2100000, guid: b833c8c474131a74ba363617d0d4895f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_11_14_18_painting
+    second: {fileID: 2100000, guid: d1df762b99f9b6349a966519084568c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_11_14_18_picture_frame
+    second: {fileID: 2100000, guid: e70f21a14572b0d44b812a30701b1a65, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_12_fireplace
+    second: {fileID: 2100000, guid: 309a717b764451c4db670394e8a218c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_13_door.001
+    second: {fileID: 2100000, guid: a3000f9af29d74148aa7d3dca34edd5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_15_rug1
+    second: {fileID: 2100000, guid: 7d291d8e2f86ef749ab854263e95ec03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_17_curtain1
+    second: {fileID: 2100000, guid: 998fbfa5ea813fe4cb04cd2372292e28, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_17_curtain2
+    second: {fileID: 2100000, guid: bd47d9a0b7d5b704493c3594fd6eb332, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_19_cabinet3
+    second: {fileID: 2100000, guid: 5fe3d8d2f3e2c2646a252d243e1ecdf5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_22_rug2
+    second: {fileID: 2100000, guid: daaf41b42e6a22146b7a17720cd27778, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_22_rug2.001
+    second: {fileID: 2100000, guid: e70755d8d0613394db578d03aa27f65e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_ceiling
+    second: {fileID: 2100000, guid: 4ef5570ab2832f446a7814d78991d76b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_ceiling.001
+    second: {fileID: 2100000, guid: bd1e5b7fd55e3c44aa258bd63abf3952, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_ceiling_molding
+    second: {fileID: 2100000, guid: 34e372dcd48b5334cabc5c8ae1acb129, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_ceiling_molding.002
+    second: {fileID: 2100000, guid: 0161935032891824c83ee35af540cf24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_floor
+    second: {fileID: 2100000, guid: 36f2e6611f3b6a84eaba14f826009d5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_molding
+    second: {fileID: 2100000, guid: 4f15939ae984f8640a1d8d383a39cdfb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_paneling
+    second: {fileID: 2100000, guid: ab6550b6a2f87f94482747e780ee08aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_spiderweb
+    second: {fileID: 2100000, guid: cd41dcba3e719e44c9587b26dc3037c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_wall
+    second: {fileID: 2100000, guid: 469ef4782fca2ed459054b6088b622e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_01_dining table
+    second: {fileID: 2100000, guid: 52136c53834fcf9408acbe7336b97bce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_02_dining chair
+    second: {fileID: 2100000, guid: 26b2f8bc18fc52946a73c65d85b9dd40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_03_plate
+    second: {fileID: 2100000, guid: 1496507bef0b4074dbbb9909a50dc684, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_04_knife
+    second: {fileID: 2100000, guid: 20e53c2237ee37c48b9981a9fe25e803, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_05_fork
+    second: {fileID: 2100000, guid: 7df259a76a111be4bb301a6848ed1fdc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_06_wine glass
+    second: {fileID: 2100000, guid: 2d17c8f4e4178ac46991c1cb40402588, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_07_candle stand
+    second: {fileID: 2100000, guid: 92d18e7fa3cf45b4b89e9df1e3060f0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_08_wine bottle
+    second: {fileID: 2100000, guid: 539322eed18b411439ce48da955aa2de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_09_chandelier
+    second: {fileID: 2100000, guid: ab0b65e4bafd5a642ae7e21466b35b19, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_11_cupboard
+    second: {fileID: 2100000, guid: 5bba5772937737d4b88c16397eb1dd13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_13_floor lamp
+    second: {fileID: 2100000, guid: 07c358f39022eb540b5435534ba0301e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_13_floor lamp_light
+    second: {fileID: 2100000, guid: 8234d09fe7bb559469ff743b87187243, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_14_painting
+    second: {fileID: 2100000, guid: 0cee3420c4c430841b2b59e8a57a7fc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_14_painting.001
+    second: {fileID: 2100000, guid: 56d75381c522ef943a064f42f6d0d1b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_14_picture frame
+    second: {fileID: 2100000, guid: 1fd9546d8ccf9164bb36aafe6fafb4f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_15_door
+    second: {fileID: 2100000, guid: a4423bc6b6bdcb242bdd50dd984ae2d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_wall
+    second: {fileID: 2100000, guid: 41ee925c161912b41931a2fa47eb68bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_01_bed_boy
+    second: {fileID: 2100000, guid: 33e59e48739dd0a4bbf2d6fde4a88cbe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_01_bed_girl
+    second: {fileID: 2100000, guid: 6ff77596b78f55b42a23fb28ab7d4e3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_02_chandelier
+    second: {fileID: 2100000, guid: 42af0c2f51c6f8d4394e8539d778ad81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_02_chandelier_light
+    second: {fileID: 2100000, guid: e625f0f84b91364498c026b268e668c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_03_wardrobe
+    second: {fileID: 2100000, guid: 44d4a3ea3da52814bb9c698cfc3f1240, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_04_dresser
+    second: {fileID: 2100000, guid: fc08e751b1a9cd24093c31b5eeeda64f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_05_nightstand
+    second: {fileID: 2100000, guid: 06e995ccf40859845818907833fd3e1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_05_table lamp
+    second: {fileID: 2100000, guid: 69b8b3d3c5f02394dbb6ad36bd49ae9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_05_table lamp_light
+    second: {fileID: 2100000, guid: 8a841bff7b1e03c47a3da0a6a44164c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_06_curtain
+    second: {fileID: 2100000, guid: 463d7087c090edc4ea7e256891b6d381, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_07_carpet
+    second: {fileID: 2100000, guid: 9e4b36c5f8f272c4c9bde01e767c9758, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_09_pigeon
+    second: {fileID: 2100000, guid: 61da2450df7e21b46a4ba8aa2206005c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_09_wall clock
+    second: {fileID: 2100000, guid: 551a9ac04576e524181cc5b41eafb03c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_10_sofa
+    second: {fileID: 2100000, guid: d088e9c306ec94f458d235936424a011, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_11_door
+    second: {fileID: 2100000, guid: b1fa052e7b3dad644a99e094f7ddd743, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_12_cushion
+    second: {fileID: 2100000, guid: 1564ac0871bd2d241a7428ace36733a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_13_stuffed animal
+    second: {fileID: 2100000, guid: f016e33db573fe348a0b4a5aa5c01f37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_14_piano
+    second: {fileID: 2100000, guid: efae879799e80e343a14117483c3119a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_16_soccer ball
+    second: {fileID: 2100000, guid: ea6ea8b7df68ca3489e212ef7e66e715, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_17_soccer goal
+    second: {fileID: 2100000, guid: 17de75c98219d714ba5b94522e4742cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_17_soccer goal_net
+    second: {fileID: 2100000, guid: a175ce1a4af6d674c959e179a0b8c0f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_18_cabinet
+    second: {fileID: 2100000, guid: d2a2df75093ebcd409ce42703637a8ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_18_trophy
+    second: {fileID: 2100000, guid: 30b8e269c3d9b8045a6bc06246d8d43e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_19_model airplane
+    second: {fileID: 2100000, guid: 63646a84a2f1cfc4fa124fc3f1ca8cab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_20_cabinet
+    second: {fileID: 2100000, guid: d94b55fe5c3a08f4c82b16c65b3b4cc0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_21_painting
+    second: {fileID: 2100000, guid: 7f53fe3ad32107d4d8efda47469fbcd5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_21_picture frame
+    second: {fileID: 2100000, guid: e931cb154953b564eb883878cf5aaa53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_22_wall lamp
+    second: {fileID: 2100000, guid: 1f7d6aeb5023ef048b3999de47cc4dff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_23_carpet2
+    second: {fileID: 2100000, guid: d4ec18e15ef41794b9d86b5008d976f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_molding
+    second: {fileID: 2100000, guid: 14dc6ac64a0c9cf46bbc8b9503a74720, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_wall_boy
+    second: {fileID: 2100000, guid: 7186d760096dfc44db26e89c2821462e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_wall_girl
+    second: {fileID: 2100000, guid: 6452a9d2bfc874e43ac96647144abef0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_01_regular book
+    second: {fileID: 2100000, guid: 49ca4aed6311b4e45b749c5f85633c06, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_02_thick book
+    second: {fileID: 2100000, guid: 9a05182b43866ca4b8c3a38bf9e988b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_03_desk
+    second: {fileID: 2100000, guid: d90dfbc8590b9cb44b92bd461b568d1f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_04_chair
+    second: {fileID: 2100000, guid: 147f6e4332ebafa4dbf4a2446ed90a49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_05_globe_earth
+    second: {fileID: 2100000, guid: cfe9b96ce3fb3154f8fe26031479b46c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_05_globe_frame
+    second: {fileID: 2100000, guid: d1d365a43de8dca48a50fa2f3a5f39bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_06_table lamp
+    second: {fileID: 2100000, guid: 9d362685d8c89854cb8a95d163bee032, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_06_table lamp_light
+    second: {fileID: 2100000, guid: ea2d928ac47ff724aa3c371da8cc0796, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_07_wall lamp
+    second: {fileID: 2100000, guid: a566c1b8d43f9d940a65449f83faca14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_08_houseplant1
+    second: {fileID: 2100000, guid: 5a666b819794992429cbb1c7e27ddae5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_09_houseplant2
+    second: {fileID: 2100000, guid: 4577cddf7cc785641a902ec357f1ccd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_09_houseplant2_leaf
+    second: {fileID: 2100000, guid: 3ae4e4edd765364429516d14a83168c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_10_houseplant3
+    second: {fileID: 2100000, guid: 6fd479a8860c3bf47bd8c600ea54de1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_10_houseplant3_leaf
+    second: {fileID: 2100000, guid: d638c5bc66c7edf439b9f6e6abb9fc36, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_11_bookshelf
+    second: {fileID: 2100000, guid: 6c4648b3606213b43972f5484f9969ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_11_bookshelf_cover
+    second: {fileID: 2100000, guid: b443a6d71e27b204e956bc83913ff5b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_11_bookshelf_paper
+    second: {fileID: 2100000, guid: e38c00fa42dc0124d82d967e657d034f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_12_chandelier
+    second: {fileID: 2100000, guid: 954734edaf33d84449798ac326d097af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_12_chandelier_chain
+    second: {fileID: 2100000, guid: bc629dc948fff024cbbd7738cbeedd15, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_13_door
+    second: {fileID: 2100000, guid: fffceab1f5c7a7b43be2114c97dc2661, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_14_bookshelf_adj1
+    second: {fileID: 2100000, guid: 6e81fcfabc9fdd14d817426662044c42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_15_bookshelf_adj2
+    second: {fileID: 2100000, guid: 8e71cb8dbab9676408b2087fbc0e810e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_16_bookshelf_adj3
+    second: {fileID: 2100000, guid: 4d87d505b5c8fa049a9cd75e89b42015, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_molding
+    second: {fileID: 2100000, guid: 8054c49a272cbc04e960f50ceaab066e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_01_large table
+    second: {fileID: 2100000, guid: 315a6471a30f91d468ed7f65cdab2d49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_02_1-seater sofa
+    second: {fileID: 2100000, guid: 5adf4281c7831224d9febe7888c13c81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_03_3-seater sofa
+    second: {fileID: 2100000, guid: cf7a91f8a5700b94bb0d89a3eeedbb4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_04_table lamp
+    second: {fileID: 2100000, guid: 74f220eb0ba863849a13d3183473af0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_04_table lamp_light
+    second: {fileID: 2100000, guid: 1238fc414f9dc3c4fbb9a8886d0de5f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_05_wall lamp
+    second: {fileID: 2100000, guid: 2d593af04a5a6e24693bc90bf9433bfc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_06_floor lamp
+    second: {fileID: 2100000, guid: 83d1f1efb53279f49aab20fa4ebfb7ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_06_floor lamp_light
+    second: {fileID: 2100000, guid: ccbabcbcd1f5ea44dab58ed38e99faa3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_07_fireplace
+    second: {fileID: 2100000, guid: 5a85c3e9560899240a51fa1b21a750e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_08_painting
+    second: {fileID: 2100000, guid: 7396753eab5f67445a73ae3ae4eb7e2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_08_picture frame
+    second: {fileID: 2100000, guid: f3d6301beb9a0a744a53384f01b61266, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_09_thick book
+    second: {fileID: 2100000, guid: 67df8fb1d627dde48a23a10c98c1e692, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_10_cushion
+    second: {fileID: 2100000, guid: b97c003ef5bab294fa07a30f3b9d7286, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_11_broken teacup
+    second: {fileID: 2100000, guid: 6898b0a05cb2c5b4b99e130e89f3cd52, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_12_broken pot
+    second: {fileID: 2100000, guid: b7f7701386a35c34e84163e61913ac89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_13_carpet
+    second: {fileID: 2100000, guid: 2ff37d130e248b346807761c10f56424, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_14_curtain
+    second: {fileID: 2100000, guid: 752a077139ebe5b4baf4b60c8744e9f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_15_chandelier
+    second: {fileID: 2100000, guid: fce98b6e6f8888d47945f7e3a2e953ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_16_door
+    second: {fileID: 2100000, guid: 4705dcb4c5b009343b0dbb17be4da739, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_17_grand piano
+    second: {fileID: 2100000, guid: f47a0079a3d9dd2468322f9f066305b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_18_jar1
+    second: {fileID: 2100000, guid: 0b72f34f5dc50684c801164a863035e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_19_jar2
+    second: {fileID: 2100000, guid: 9522203bb1bda4449b2a2e1e1c773ba8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_20_birdcage
+    second: {fileID: 2100000, guid: 290b3ef11a227504c982b6079e157348, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_21_medium table
+    second: {fileID: 2100000, guid: 848341e28fd71f04caa1d14e3ded7add, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_22_chair
+    second: {fileID: 2100000, guid: 2ccf3d6bfcd3fda43afa7641a07dfafa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_molding
+    second: {fileID: 2100000, guid: 03ced24df16406c4898b7e30cabac07d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_wall
+    second: {fileID: 2100000, guid: 4191cd7ce3e9e3e4aab3a7872556df46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: 938cb9d53a75ce14ea267ba8c9f286f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.006
+    second: {fileID: 2100000, guid: d82dc4662ed735d4eb2aced9f3ad7e47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.010
+    second: {fileID: 2100000, guid: 8f7a9ed8cfcd42b4796471232edaed7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vine
+    second: {fileID: 2100000, guid: b08b203d3db85634c9fc4322a296470e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: beige gray
+    second: {fileID: 2100000, guid: 66d7bb896cd2611438fea47b482d1121, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black
+    second: {fileID: 2100000, guid: 21d7dcdb9ca77f84fb8f61cc84cfc9e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_paper
+    second: {fileID: 2100000, guid: bcb1125e31ce60c49a3778885ce556f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brick
+    second: {fileID: 2100000, guid: b714461e59935e94a8717a758a06cbb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ceiling_bake
+    second: {fileID: 2100000, guid: bf03153130aee0143a3aa089350ec51d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream
+    second: {fileID: 2100000, guid: a075f572b890c764d9bacf0d5868c5c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream2
+    second: {fileID: 2100000, guid: bfcfef002f3f71c42a3849d8128d90b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream2_paneling3
+    second: {fileID: 2100000, guid: 302b050a42b3741478b5fed115d48077, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream2_paneling4
+    second: {fileID: 2100000, guid: ba10b9d60383f844e81729b5dcbf1e0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream2_paneling5
+    second: {fileID: 2100000, guid: 627336a5a600e7c4ca6e344129648f00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dark brown
+    second: {fileID: 2100000, guid: 81a964335f3b60541982b3832d297439, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dark gray
+    second: {fileID: 2100000, guid: 59dd2acd1c6affc43ae6753f9f5adc06, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: earth
+    second: {fileID: 2100000, guid: 5764b1384808c7549b9d8a38158ae4ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric
+    second: {fileID: 2100000, guid: 5277b071be0575c43847f46fffa5e4b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric2
+    second: {fileID: 2100000, guid: 825cd305ffbb8f941abbaade81146760, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric_blue
+    second: {fileID: 2100000, guid: a48027856da0954478985a69e20b77b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric_brown
+    second: {fileID: 2100000, guid: 685b12d27c39c8344a0c4fafcd1ba274, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric_pink
+    second: {fileID: 2100000, guid: a6621317b4eac37488fe3ce4b8b1f1db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric_white
+    second: {fileID: 2100000, guid: c2f031c2b4a4fb940a2dadcd1b309687, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fire
+    second: {fileID: 2100000, guid: 0a083414f6cf4904b9fb88c7b5067c56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fire.001
+    second: {fileID: 2100000, guid: 178198058e7a3504eb15094de5b1252a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: floor
+    second: {fileID: 2100000, guid: 2d4dc51e1ccd8154896883f090f0167b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: floor_bake
+    second: {fileID: 2100000, guid: 2bc8ad49ea1583d46bf6bc0e7ee460fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass
+    second: {fileID: 2100000, guid: 5d9378cd834ff114a813aabe08828e1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold
+    second: {fileID: 2100000, guid: a51b4549bb0f7dd45a8f6f28e2c44b79, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold.001
+    second: {fileID: 2100000, guid: fb50bf37d45083b4da9cd7d8b7605637, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold2
+    second: {fileID: 2100000, guid: d12c04c2a7db9d24baa735c704b1ddbc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold2_colorchange1
+    second: {fileID: 2100000, guid: 638ac47c8406c9846805ca116cf10193, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold2_colorchange2
+    second: {fileID: 2100000, guid: 4ee61f8e93eac2b4badf46c92c84b2b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold2_custom
+    second: {fileID: 2100000, guid: 62c759120a94f4246bead2ef69c0aa54, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: green
+    second: {fileID: 2100000, guid: 4245469c126563443901b60eec09b2e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: 4c47a2d6a97e2724fbf10e0984d56190, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: leaf_sansevieria
+    second: {fileID: 2100000, guid: 29a395b66ed809641bd2493d7f12cb2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light
+    second: {fileID: 2100000, guid: 9b17d337f1045904780ecb48aa162850, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light.001
+    second: {fileID: 2100000, guid: 2f70ddb856897e04fb03a759c6a03ef8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_stage5
+    second: {fileID: 2100000, guid: cd8b301dba500294c9b409d697693da4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: off white
+    second: {fileID: 2100000, guid: b6e477e12ad3d7a42900bf3ee80a40fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: paneling_bake
+    second: {fileID: 2100000, guid: 61a05acd02b14484486ca432e0c041d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink
+    second: {fileID: 2100000, guid: 48a9e498558324544a4764d85bba2fb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pot
+    second: {fileID: 2100000, guid: fed1619167c11d84fb9286edee3107bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple
+    second: {fileID: 2100000, guid: cdc8052a027538b439494a9e9aaf6e13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple2
+    second: {fileID: 2100000, guid: d31ed77849080e749a22d4d56cd86bab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red
+    second: {fileID: 2100000, guid: 0b7132fed8d64b44287359d0b1f9429a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sarracenia
+    second: {fileID: 2100000, guid: 937fbca0afc112f4da21b9a6fd5dcd37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shade
+    second: {fileID: 2100000, guid: c15e61e42a1f75a46853f82617174314, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: silver
+    second: {fileID: 2100000, guid: 146d49d0a0940e045a1e930375e2ba65, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: soil
+    second: {fileID: 2100000, guid: 6cc4973d5bc62b34f813617e03a7681d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stone
+    second: {fileID: 2100000, guid: 0c3fe7caea6292a418dccc03a09a98df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tex_cabinet2
+    second: {fileID: 2100000, guid: 9143b52ae5e8ff4408ac5e4717a63d37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tex_chair.001
+    second: {fileID: 2100000, guid: 1f02a61a60377e24aa922df01e16fc8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tex_sidetable.001
+    second: {fileID: 2100000, guid: 4a7d2a95e72e60a4893810468fe054c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tex_table.001
+    second: {fileID: 2100000, guid: b6703d286f73e6446aba82715ca436be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wall_bake
+    second: {fileID: 2100000, guid: d5e244f72b1121c45b003763025aee7d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: warm brown
+    second: {fileID: 2100000, guid: 76d0d1d4ecb8f5641a4b0766d0a8f86d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white.001
+    second: {fileID: 2100000, guid: e836ad81fb8f3644fb32a8dbb4801b69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_custom
+    second: {fileID: 2100000, guid: 91340197666c3aa45a35becf7ac612b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood
+    second: {fileID: 2100000, guid: 22a2ad4abbc49c04d8608e034725c1f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood2
+    second: {fileID: 2100000, guid: 9d5fe9c88a29cbd4d9b8599d401c72e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood3
+    second: {fileID: 2100000, guid: bd21cfad53db27f4a859293e3c55ef80, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood4
+    second: {fileID: 2100000, guid: ae9c5ed9de916374f903741d3d72f8d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood5
+    second: {fileID: 2100000, guid: a6c8c3fd62ec4ca4bae66d65393e710b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u7D68\u6BEF\u30C7\u30B6\u30A4\u30F3"
+    second: {fileID: 2100000, guid: 4564996a24b3330499a563f056972fc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u7D71\u5408\u7248"
+    second: {fileID: 2100000, guid: 49af4ceec89b1114d9ee46c3b9f651c5, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
