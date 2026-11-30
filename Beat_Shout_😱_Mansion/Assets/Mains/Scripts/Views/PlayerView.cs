@@ -81,6 +81,8 @@ namespace Mains.Views
         private HashSet<Transform> _currentHitSetToPoltergeistAddSePlayer = new HashSet<Transform>();
         /// <summary>シャウトチャンスレンジ検知</summary>
         private List<Transform> _shoutChanceRangesToPoltergeistAddSePlayer = new List<Transform>();
+        /// <summary>シャウト成功判定タイマー</summary>
+        private System.IDisposable _shoutSuccessedDisposable;
         /// <summary>R3のリソース管理</summary>
         private DisposableBag _disposableBag = new DisposableBag();
 
@@ -137,6 +139,7 @@ namespace Mains.Views
             var set = settings;
             _script_XyloApi = new Script_xyloApi();
             var api = _script_XyloApi;
+            var playerShoutChanceTable = シャウトチャンスパートの共通パラメータ管理用テーブル;
             // 着地した瞬間も足音を鳴らす
             ReactiveProperty<bool> isGrounded = new();
             isGrounded.DistinctUntilChanged()
@@ -797,14 +800,19 @@ namespace Mains.Views
             bool isShoutSuccessProcessed = false;
             var playerTable = set.playerTable;
             _rayLength = playerTable.rayLengthDefault;
+            var shoutSuccessStrategyId = playerShoutChanceTable.shoutSuccessStrategyId;
+            // シャウト成功したか
+            ReactiveCommand<bool> isSucceededShout = new ReactiveCommand<bool>();
             Observable.EveryUpdate()
                 .Select(_ => _playerViewModel.InteractionPart)
                 .Where(x => x != null)
                 .Take(1)
                 .Subscribe(x =>
                 {
+                    var tmpShoutSuccessStrategyId = shoutSuccessStrategyId;
                     x.Subscribe(x =>
                     {
+                        var shoutSuccessStrategyId = tmpShoutSuccessStrategyId;
                         disposableShoutChanceRangesSetter?.Dispose();
                         disposableDbLevel?.Dispose();
                         // パートが変わったら成功判定フラグをリセット
@@ -852,6 +860,7 @@ namespace Mains.Views
                                     .Take(1)
                                     .Subscribe(_ =>
                                     {
+                                        var tmpShoutSuccessStrategyId = shoutSuccessStrategyId;
                                         isShoutSuccessProcessed = true;
                                         successShoutPosition = trans.position;
                                         successShoutEulerAngles = trans.eulerAngles;
@@ -860,6 +869,17 @@ namespace Mains.Views
                                             .OrderBy(t => Vector3.SqrMagnitude(t.position - headTrans.position))
                                             .Select(q => q.GetComponent<ShoutChanceRangeView>().PoltergeistView)
                                             .FirstOrDefault();
+
+                                        switch (tmpShoutSuccessStrategyId)
+                                        {
+                                            case 1:
+                                                // [シャウト成功インタラクション] 1-a. シャウト成功したかを有効にして、シャウト成功判定タイマーを停止する
+                                                isSucceededShout.Execute(true);
+                                                _shoutSuccessedDisposable?.Dispose();
+
+                                                break;
+                                        }
+
                                         // [シャウト成功インタラクション] 2. オバケが飛び出すエフェクト生成
                                         poltergeistView.AsyncDoBurstGhosts();
                                         poltergeistView.InstanceMissileTempoSpawner();
@@ -905,18 +925,57 @@ namespace Mains.Views
                 })
                 .AddTo(ref _disposableBag);
 
+
+            // シャウト成功／失敗によって、正気度の回復／消失を制御
+            var shoutSuccessTimeSec = playerShoutChanceTable.シャウト成功判定タイマー;
+            var shoutUpHorrorCount = playerShoutChanceTable.シャウト回復値;
+            var shoutDownHorrorCount = playerShoutChanceTable.シャウト消失値;
+
             // ブレイブシャウト用
             // 一定のレベルを超えた際に一定時間減少を止める
-            dbLevel.Where(x => シャウトチャンスパートの共通パラメータ管理用テーブル.シャウト達成デシベル <= x &&
+            dbLevel.Where(x => (_playerViewModel.InteractionPart.CurrentValue.Equals(InteractionPart.Search) || _playerViewModel.InteractionPart.CurrentValue.Equals(InteractionPart.ShoutChance)) &&
+                シャウトチャンスパートの共通パラメータ管理用テーブル.シャウト達成デシベル <= x &&
                 !isStopHorrorCount)
                 .Subscribe(async _ =>
                 {
                     isStopHorrorCount = true;
                     _playerViewModel.SetIsStopHorrorCount(isStopHorrorCount);
                     int time = (int)(シャウトチャンスパートの共通パラメータ管理用テーブル.恐怖値のカウント停止時間 * 1000f);
+
+                    switch (shoutSuccessStrategyId)
+                    {
+                        case 1:
+                            _shoutSuccessedDisposable?.Dispose();
+                            _shoutSuccessedDisposable = isSucceededShout.Take(1).Subscribe(isSucceededShout =>
+                            {
+                                if (isSucceededShout)
+                                {
+                                    // 恐怖値が減少（≒正気度を回復）
+                                    _playerViewModel.AddHorrorCount(shoutUpHorrorCount * -1f);
+                                }
+                                else
+                                {
+                                    // 恐怖値が増加（≒正気度を消失）
+                                    _playerViewModel.AddHorrorCount(shoutDownHorrorCount * 1f);
+                                }
+
+                            })
+                                .AddTo(ref _disposableBag);
+
+                            break;
+                    }
+
                     await Task.Delay(time);
+
                     isStopHorrorCount = false;
                     _playerViewModel.SetIsStopHorrorCount(isStopHorrorCount);
+                    switch (shoutSuccessStrategyId)
+                    {
+                        case 1:
+                            isSucceededShout.Execute(false);
+
+                            break;
+                    }
                 })
                 .AddTo(ref _disposableBag);
 
@@ -1180,6 +1239,7 @@ namespace Mains.Views
         private void OnDestroy()
         {
             var set = settings;
+            var playerShoutChanceTable = シャウトチャンスパートの共通パラメータ管理用テーブル;
             _disposableBag.Dispose();
             _script_XyloApi?.Dispose();
             _playerViewModel?.Dispose();
@@ -1190,6 +1250,16 @@ namespace Mains.Views
 
             _currentHitSetToPoltergeistAddSePlayer.Clear();
             _shoutChanceRangesToPoltergeistAddSePlayer.Clear();
+
+            var shoutSuccessStrategyId = playerShoutChanceTable.shoutSuccessStrategyId;
+
+            switch (shoutSuccessStrategyId)
+            {
+                case 1:
+                    _shoutSuccessedDisposable?.Dispose();
+
+                    break;
+            }
         }
 
         /// <summary>

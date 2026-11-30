@@ -1461,9 +1461,24 @@ namespace Mains.Views
             {
                 if (_motorView != null)
                 {
-                    _motorView.OnActionAsObservable.Where(x => x)
+                    // 実行中フラグ
+                    ReactiveProperty<bool> isPlaying = new ReactiveProperty<bool>();
+                    // 待機時間
+                    double waitTimeSec = 3d;
+
+                    // 実行中フラグは3秒後に解放する
+                    isPlaying.Where(x => x).Subscribe(_ =>
+                        {
+                            Observable.Timer(System.TimeSpan.FromSeconds(waitTimeSec)).Subscribe(_ => isPlaying.Value = false).AddTo(d);
+                        })
+                        .AddTo(d);
+
+                    // アニメーションのトリガー同期で発火。但し、最後に再生されてから3秒くらいは再生をロック
+                    _motorView.OnActionAsObservable.Where(x => !isPlaying.CurrentValue && x)
                         .Subscribe(_ =>
                         {
+                            isPlaying.Value = true;
+
                             PlayLaughSE(laughSettings);
                         })
                         .AddTo(d);
@@ -1505,7 +1520,7 @@ namespace Mains.Views
                             if (timer <= 0f)
                             {
                                 // SEを再生
-                                PlayLaughSE(laughSettings);
+                                PlayLaughSELoop();
                                 timer = _currentLaughInterval;
                             }
                         }
@@ -1582,6 +1597,32 @@ namespace Mains.Views
             if (t3DSoundPlayer != null)
             {
                 string seName = UniqueSeName.BUB_FloatingBook4.ToString();
+                var instanceId = GetInstanceID();
+                var trans = _transform;
+                var isUseRegion = set.isUseRegion;
+                var criAtomRegion = set.criAtomRegion;
+                CriAtomEx3dRegion regionHandle = null;
+                if (isUseRegion)
+                {
+                    regionHandle = criAtomRegion.region3dHn;
+                }
+                t3DSoundPlayer.PlaySound(seName, 1f, instanceId, trans.position, trans.forward, regionHandle);
+            }
+        }
+
+        /// <summary>
+        /// オバケのポルターガイストSEを再生
+        /// </summary>
+        private void PlayLaughSELoop()
+        {
+            // 家具のSE（共通のガタガタ音）を再生させる
+            var set = settings;
+            ObjectsPoolView objectsPoolView = ObjectsPoolView;
+            Se_3D_PickerCustomizeView t3DSoundPlayer = objectsPoolView?.Get3DSoundPlayer();
+
+            if (t3DSoundPlayer != null)
+            {
+                string seName = UniqueSeName.BUB_CreakingWoodenChair.ToString();
                 var instanceId = GetInstanceID();
                 var trans = _transform;
                 var isUseRegion = set.isUseRegion;
@@ -1814,5 +1855,7 @@ namespace Mains.Views
         Unknown,
         /// <summary>本が空中に浮く音４</summary>
         BUB_FloatingBook4,
+        /// <summary>テーブルが揺れる音</summary>
+        BUB_CreakingWoodenChair,
     }
 }
