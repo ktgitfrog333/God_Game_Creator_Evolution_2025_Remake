@@ -2158,6 +2158,10 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 898264394975255252, guid: 7965f5eec021b6d41bdce949683f8c09, type: 3}
+      propertyPath: m_Size.x
+      value: 0.8860011
+      objectReference: {fileID: 0}
     - target: {fileID: 943989940099182213, guid: 7965f5eec021b6d41bdce949683f8c09, type: 3}
       propertyPath: m_Mesh
       value: 
