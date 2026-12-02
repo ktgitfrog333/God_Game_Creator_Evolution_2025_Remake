@@ -608,6 +608,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &8012745961839469849
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1100,6 +1104,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &1039895076831253155
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2053,6 +2061,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &5294461173115112807
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2157,6 +2169,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &7145795049341841178
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3240,6 +3256,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &7788041558091624690
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3344,6 +3364,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &3629290170944268447
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4605,6 +4629,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &5757509698214548477
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4838,6 +4866,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 1
     playAddSEQueName: BUB_LampSwitch
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &1565899884611887819
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5339,6 +5371,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 1
     playAddSEQueName: BUB_CandleGoingOut
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &5423376296374541429
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5443,6 +5479,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &4834217982255837214
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6482,6 +6522,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &554950614618258643
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6501,7 +6545,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.53149414, y: 1.2867479, z: 0.52439594}
+  m_Size: {x: 1.186001, y: 1.2867479, z: 1.186001}
   m_Center: {x: -0.010647774, y: -0.20042683, z: 0}
 --- !u!1 &7458805583200132883
 GameObject:
@@ -6661,6 +6705,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &7697687583522768080
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6853,6 +6901,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &549936081476039221
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7033,6 +7085,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 1
     playAddSEQueName: BUB_GlobeSpinning
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &4610081829009073897
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7904,6 +7960,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &3653883622640950950
 BoxCollider:
   m_ObjectHideFlags: 0

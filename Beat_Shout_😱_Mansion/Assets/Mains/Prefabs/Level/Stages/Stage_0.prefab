@@ -492,6 +492,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &9106380317634013448
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -511,7 +515,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.6413016, y: 1.275364, z: 0.6376779}
+  m_Size: {x: 0.8860011, y: 1.275364, z: 0.8860011}
   m_Center: {x: 0.0018116236, y: 0.12088186, z: 0.00000020861626}
 --- !u!1 &1010535048584186828
 GameObject:
@@ -1515,6 +1519,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &4109020383048714909
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1534,7 +1542,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.45555657, y: 1.0325042, z: 0.58828115}
+  m_Size: {x: 0.8860011, y: 1.0325042, z: 0.58828115}
   m_Center: {x: -0.00406301, y: 0.012451947, z: -0.0027086139}
 --- !u!1 &3423272743599114054
 GameObject:
@@ -1727,6 +1735,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &2836489365027652123
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1928,6 +1940,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &6365621500122898596
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1947,7 +1963,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.5100124, y: 0.91643596, z: 0.506213}
+  m_Size: {x: 0.8860011, y: 0.91643596, z: 0.8860011}
   m_Center: {x: 0.0018988252, y: -0.21558207, z: 0.00000020861626}
 --- !u!1 &3928290389597519625
 GameObject:
@@ -2033,6 +2049,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 1
     playAddSEQueName: BUB_LampSwitch
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &916647838461563245
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2052,7 +2072,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 1.5707576, y: 1.6348238, z: 0.68600106}
+  m_Size: {x: 1.5707576, y: 1.6348238, z: 0.8860011}
   m_Center: {x: 0.005945444, y: 0.17461208, z: -0.061434627}
 --- !u!1 &4213744873038457098
 GameObject:
@@ -2898,6 +2918,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &7796037798689241928
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2917,7 +2941,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 1.5620513, y: 0.5361519, z: 0.75482017}
+  m_Size: {x: 1.5620513, y: 0.5361519, z: 0.8860011}
   m_Center: {x: -0.0057917233, y: 0.014276352, z: 0.013504386}
 --- !u!1 &5651820358735637496
 GameObject:
@@ -3902,6 +3926,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &2836971717393845496
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3921,7 +3949,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.45555657, y: 1.0325042, z: 0.58828115}
+  m_Size: {x: 0.8860011, y: 1.0325042, z: 0.8860011}
   m_Center: {x: -0.00406301, y: 0.012451947, z: -0.0027086139}
 --- !u!1 &7081520099276363426
 GameObject:
@@ -4112,6 +4140,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &8047118494833217824
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4131,7 +4163,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.45555657, y: 1.0325042, z: 0.58828115}
+  m_Size: {x: 0.8860011, y: 1.0325042, z: 0.58828115}
   m_Center: {x: -0.00406301, y: 0.012451947, z: -0.0027086139}
 --- !u!1 &7434962580908708357
 GameObject:
@@ -4247,6 +4279,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &6473228484454015638
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4266,7 +4302,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.45555657, y: 1.0325042, z: 0.58828115}
+  m_Size: {x: 0.8860011, y: 1.0325042, z: 0.8860011}
   m_Center: {x: -0.00406301, y: 0.012451947, z: -0.0027086139}
 --- !u!1 &7634257288293225156
 GameObject:
@@ -4975,6 +5011,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &4851261855111430285
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5213,6 +5253,10 @@ MonoBehaviour:
     criAtomRegion: {fileID: 0}
     isPlayAddSE: 0
     playAddSEQueName: 
+    playAddSEQueNames: []
+    add_02_10_fireplace_fbxView: {fileID: 0}
+    add_03_19_model_airplane_fbxView: {fileID: 0}
+    airplaneRenderer: {fileID: 0}
 --- !u!65 &6166394569546629652
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5232,7 +5276,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
-  m_Size: {x: 0.7129868, y: 1.6309296, z: 0.5486461}
+  m_Size: {x: 0.8860011, y: 1.6309296, z: 0.8860011}
   m_Center: {x: 0.0038262897, y: 0.011664748, z: -0.02115458}
 --- !u!1 &9012474252279242183
 GameObject:
