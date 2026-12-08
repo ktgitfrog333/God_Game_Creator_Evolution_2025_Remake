@@ -606,8 +606,8 @@ MonoBehaviour:
       ghostVoiceType: 0
     isUseRegion: 1
     criAtomRegion: {fileID: 0}
-    isPlayAddSE: 0
-    playAddSEQueName: 
+    isPlayAddSE: 1
+    playAddSEQueName: BUB_CreakingChair
     playAddSEQueNames: []
     add_02_10_fireplace_fbxView: {fileID: 0}
     add_03_19_model_airplane_fbxView: {fileID: 0}
@@ -2167,8 +2167,8 @@ MonoBehaviour:
       ghostVoiceType: 0
     isUseRegion: 1
     criAtomRegion: {fileID: 0}
-    isPlayAddSE: 0
-    playAddSEQueName: 
+    isPlayAddSE: 1
+    playAddSEQueName: BUB_CreakingChair
     playAddSEQueNames: []
     add_02_10_fireplace_fbxView: {fileID: 0}
     add_03_19_model_airplane_fbxView: {fileID: 0}
