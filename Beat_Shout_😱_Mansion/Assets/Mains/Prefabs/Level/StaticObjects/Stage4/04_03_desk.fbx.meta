@@ -3,11 +3,16 @@ guid: 4c7f1c1d8e1f09f4f998c40210a8ad08
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_03_desk
+    second: {fileID: 2100000, guid: 3c4a8e0ee8f705d4d9d143c13c5bf964, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

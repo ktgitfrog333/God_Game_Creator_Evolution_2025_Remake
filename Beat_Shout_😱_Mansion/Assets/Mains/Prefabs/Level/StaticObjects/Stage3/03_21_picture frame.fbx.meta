@@ -3,11 +3,21 @@ guid: 6a7562662e343c3408bb5fc54889e5f6
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_21_painting
+    second: {fileID: 2100000, guid: 7f53fe3ad32107d4d8efda47469fbcd5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_21_picture frame
+    second: {fileID: 2100000, guid: e931cb154953b564eb883878cf5aaa53, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

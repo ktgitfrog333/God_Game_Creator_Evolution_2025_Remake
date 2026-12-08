@@ -3,11 +3,16 @@ guid: fa57b5ca1c769144b9aaa8866909ccf2
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_13_carpet
+    second: {fileID: 2100000, guid: a97b3cf79570efc419c0f2ef49a6df9c, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

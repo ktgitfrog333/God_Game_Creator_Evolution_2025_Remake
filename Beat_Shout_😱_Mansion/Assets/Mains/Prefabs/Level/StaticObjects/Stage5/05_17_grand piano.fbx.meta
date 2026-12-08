@@ -3,11 +3,16 @@ guid: 0ae2f0ef0cf175c429a96e2aae3da90e
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_17_grand piano
+    second: {fileID: 2100000, guid: 682c3f87b319b5649917900ffc4cf22e, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

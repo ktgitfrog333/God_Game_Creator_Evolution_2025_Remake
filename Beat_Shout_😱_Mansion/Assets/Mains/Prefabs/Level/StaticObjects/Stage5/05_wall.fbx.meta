@@ -3,11 +3,31 @@ guid: ffba508ceb04c054abb18ac987814c20
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_ceiling
+    second: {fileID: 2100000, guid: 95d087b4f4ce57247a8173ccba38cf14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_paneling
+    second: {fileID: 2100000, guid: 58696f81c45d79a49beac889130f18a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_molding
+    second: {fileID: 2100000, guid: 108e8b9b0e9228c42b48dd3c546e613e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_wall
+    second: {fileID: 2100000, guid: 1bcd2686a594ad94bbc0cc61043ab055, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

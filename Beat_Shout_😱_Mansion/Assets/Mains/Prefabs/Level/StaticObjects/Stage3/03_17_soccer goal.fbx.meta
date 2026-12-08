@@ -3,11 +3,21 @@ guid: 5ddd7110b39bec04c9cfc5fab75c2974
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_17_soccer goal
+    second: {fileID: 2100000, guid: 17de75c98219d714ba5b94522e4742cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_17_soccer goal_net
+    second: {fileID: 2100000, guid: a175ce1a4af6d674c959e179a0b8c0f5, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

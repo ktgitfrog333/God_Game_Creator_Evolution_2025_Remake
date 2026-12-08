@@ -3,11 +3,31 @@ guid: 9a3d004f7c0b98c4398f73bd47164ec5
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_13_door
+    second: {fileID: 2100000, guid: 62e8203c4c32048489157c7b9b98a822, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 02_15_door
+    second: {fileID: 2100000, guid: a4423bc6b6bdcb242bdd50dd984ae2d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gold2
+    second: {fileID: 2100000, guid: 9dcb82020e60c48468bd9c377fa1e712, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood
+    second: {fileID: 2100000, guid: 083c37d96b31ce140ac944473e54943a, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

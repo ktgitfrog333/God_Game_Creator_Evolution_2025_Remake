@@ -3,11 +3,21 @@ guid: ac99c2c2eecabc6468c40e744f822bed
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_17_curtain
+    second: {fileID: 2100000, guid: 01f33bdfb1b22304f8dbde917daf3d6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_17_curtain1
+    second: {fileID: 2100000, guid: 998fbfa5ea813fe4cb04cd2372292e28, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
