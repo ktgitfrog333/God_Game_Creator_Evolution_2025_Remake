@@ -115,6 +115,8 @@ namespace Mains.Views
         private float _currentLaughInterval;
         /// <summary>静的コライダー群</summary>
         private Transform _staticColldersInstance;
+        /// <summary>初期化完了フラグ</summary>
+        private bool _isCompletedInitialized;
 
         private void Reset()
         {
@@ -396,10 +398,29 @@ namespace Mains.Views
                     {
                         var add_02_10_fireplace_fbxView = set.add_02_10_fireplace_fbxView;
                         var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
+                        var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
+                        var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
 
-                        if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null)
+                        // 設定されている演出の数をカウント
+                        int directionCount = 0;
+                        if (add_02_10_fireplace_fbxView != null) directionCount++;
+                        if (add_03_19_model_airplane_fbxView != null) directionCount++;
+                        if (addWallClock_PositionRootView != null) directionCount++;
+
+                        // 複数設定されている場合は警告して中断
+                        if (directionCount > 1)
                         {
-                            if (add_02_10_fireplace_fbxView != null && add_03_19_model_airplane_fbxView == null)
+                            Debug.LogWarning($"演出処理の複合は不適切な可能性があります。組み合わせが正しいか仕様を確認してください。" +
+                                $" \n add_02_10_fireplace_fbxView: [{add_02_10_fireplace_fbxView}]" +
+                                $" \n add_03_19_model_airplane_fbxView: [{add_03_19_model_airplane_fbxView}]" +
+                                $" \n addWallClock_PositionRootView: [{addWallClock_PositionRootView}]");
+
+                            return;
+                        }
+
+                        if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null || addWallClock_PositionRootView != null)
+                        {
+                            if (add_02_10_fireplace_fbxView != null)
                             {
                                 add_02_10_fireplace_fbxView.StopDirection();
                             }
@@ -407,11 +428,9 @@ namespace Mains.Views
                             {
                                 add_03_19_model_airplane_fbxView.StopDirection();
                             }
-                            else
+                            else if (addWallClock_PositionRootView != null)
                             {
-                                Debug.LogWarning($"演出処理の複合は不適切な可能性があります。組み合わせが正しいか仕様を確認してください。" +
-                                    $" \n add_02_10_fireplace_fbxView: [{add_02_10_fireplace_fbxView}]" +
-                                    $" \n add_03_19_model_airplane_fbxView: [{add_03_19_model_airplane_fbxView}]");
+                                addWallClock_PositionRootView.StopDirection();
                             }
                         }
                     }
@@ -581,12 +600,38 @@ namespace Mains.Views
                 }
             })
                 .AddTo(ref _disposableBag);
+
+            var isPlayAddSE = set.isPlayAddSE;
+            var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
+            var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
+            var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
+
+            if (isPlayAddSE)
+            {
+                if (add_03_19_model_airplane_fbxView != null)
+                {
+                    var airplaneRenderer = set.airplaneRenderer;
+
+                    // 初期化処理は一度のみ行う
+                    add_03_19_model_airplane_fbxView.Initialize(airplaneRenderer);
+                }
+                if (addWallClock_PositionRootView != null)
+                {
+                    var add_03_09_wall_clockAnimator = addWallClock_PositionRoots.add_03_09_wall_clockAnimator;
+                    var add_03_09_pigeonAnimator = addWallClock_PositionRoots.add_03_09_pigeonAnimator;
+
+                    addWallClock_PositionRootView.Initialize(add_03_09_wall_clockAnimator, add_03_09_pigeonAnimator);
+                }
+            }
+
             _script_XyloApi = new Script_xyloApi();
             _script_XyloApi.SetBGMPartController();
             _fadeImageView = FindAnyObjectByType<FadeImageView>();
             _selectsFadeImageView = FindAnyObjectByType<Selects.Views.FadeImageView>();
             _homingObjectPoolerCustomizeView = FindAnyObjectByType<HomingObjectPoolerCustomizeView>();
             _objectPoolerXyloOtherCustomizeView = FindAnyObjectByType<ObjectPoolerXyloOtherCustomizeView>();
+
+            _isCompletedInitialized = true;
         }
 
         /// <summary>
@@ -678,12 +723,15 @@ namespace Mains.Views
         {
             var set = settings;
             var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
+            var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
+            var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
 
             StopPatrolTimer();
             _disposableBag.Dispose();
             _script_XyloApi?.Dispose();
             _poltergeistViewModel?.Dispose();
             add_03_19_model_airplane_fbxView?.Dispose();
+            addWallClock_PositionRootView?.Dispose();
         }
 
         /// <summary>
@@ -1651,10 +1699,29 @@ namespace Mains.Views
             var add_02_10_fireplace_fbxView = set.add_02_10_fireplace_fbxView;
             var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
             var intervalMaxAddSE = poltergeistTable.subSettings.laughSettings.intervalMaxAddSE;
+            var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
+            var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
 
-            if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null)
+            if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null || addWallClock_PositionRootView != null)
             {
-                if (add_02_10_fireplace_fbxView != null && add_03_19_model_airplane_fbxView == null)
+                // 設定されている演出の数をカウント
+                int directionCount = 0;
+                if (add_02_10_fireplace_fbxView != null) directionCount++;
+                if (add_03_19_model_airplane_fbxView != null) directionCount++;
+                if (addWallClock_PositionRootView != null) directionCount++;
+
+                // 複数設定されている場合は警告して中断
+                if (directionCount > 1)
+                {
+                    Debug.LogWarning($"演出処理の複合は不適切な可能性があります。組み合わせが正しいか仕様を確認してください。" +
+                        $" \n add_02_10_fireplace_fbxView: [{add_02_10_fireplace_fbxView}]" +
+                        $" \n add_03_19_model_airplane_fbxView: [{add_03_19_model_airplane_fbxView}]" +
+                        $" \n addWallClock_PositionRootView: [{addWallClock_PositionRootView}]");
+
+                    yield break;
+                }
+
+                if (add_02_10_fireplace_fbxView != null)
                 {
                     // 暖炉専用のSE再生処理
                     add_02_10_fireplace_fbxView.OnStoppedDirection.Subscribe(_ =>
@@ -1685,25 +1752,39 @@ namespace Mains.Views
                 }
                 else if (add_03_19_model_airplane_fbxView != null)
                 {
-                    var airplaneRenderer = set.airplaneRenderer;
+                    Observable.EveryUpdate()
+                        .Where(_ => _isCompletedInitialized)
+                        .Take(1)
+                        .Subscribe(_ =>
+                        {
+                            add_03_19_model_airplane_fbxView.OnStoppedDirection.Subscribe(_ =>
+                            {
+                                _isPlayingAddSE = false;
+                            })
+                                .AddTo(ref _disposableBag);
 
-                    // 初期化処理は一度のみ行う
-                    add_03_19_model_airplane_fbxView.Initialize(airplaneRenderer);
-
-                    add_03_19_model_airplane_fbxView.OnStoppedDirection.Subscribe(_ =>
-                    {
-                        _isPlayingAddSE = false;
-                    })
+                            add_03_19_model_airplane_fbxView.PlayDirection();
+                            PlayAddSE();
+                        })
                         .AddTo(ref _disposableBag);
-
-                    add_03_19_model_airplane_fbxView.PlayDirection();
-                    PlayAddSE();
                 }
-                else
+                else if (addWallClock_PositionRootView != null)
                 {
-                    Debug.LogWarning($"演出処理の複合は不適切な可能性があります。組み合わせが正しいか仕様を確認してください。" +
-                        $" \n add_02_10_fireplace_fbxView: [{add_02_10_fireplace_fbxView}]" +
-                        $" \n add_03_19_model_airplane_fbxView: [{add_03_19_model_airplane_fbxView}]");
+                    Observable.EveryUpdate()
+                        .Where(_ => _isCompletedInitialized)
+                        .Take(1)
+                        .Subscribe(_ =>
+                        {
+                            addWallClock_PositionRootView.OnStoppedDirection.Subscribe(_ =>
+                            {
+                                _isPlayingAddSE = false;
+                            })
+                                .AddTo(ref _disposableBag);
+
+                            addWallClock_PositionRootView.PlayDirection();
+                            PlayAddSE();
+                        })
+                        .AddTo(ref _disposableBag);
                 }
 
                 yield return null;
@@ -1833,6 +1914,8 @@ namespace Mains.Views
         public Add_03_19_model_airplane_fbxView add_03_19_model_airplane_fbxView;
         /// <summary>木製の飛行機FBXモデルのスキンメッシュレンダラー</summary>
         public SkinnedMeshRenderer airplaneRenderer;
+        /// <summary>ウォールクロックポジションルートの設定</summary>
+        public AddWallClock_PositionRoots addWallClock_PositionRoots;
 
         /// <summary>
         /// オバケの攻撃タイプの設定
@@ -1843,6 +1926,20 @@ namespace Mains.Views
             /// <summary>オバケ弾（本）</summary>
             /// <see cref="GhostAttackType.ThrowBookNotInstance"/>
             public Transform ghostBulletBookInstance;
+        }
+
+        /// <summary>
+        /// ウォールクロックポジションルートの設定
+        /// </summary>
+        [System.Serializable]
+        public class AddWallClock_PositionRoots
+        {
+            /// <summary>ウォールクロックポジションルートのビュー</summary>
+            public AddWallClock_PositionRootView addWallClock_PositionRootView;
+            /// <summary>ウォールクロックのアニメータコントローラ</summary>
+            public Animator add_03_09_wall_clockAnimator;
+            /// <summary>ピジョンのアニメータコントローラ</summary>
+            public Animator add_03_09_pigeonAnimator;
         }
     }
 
