@@ -401,12 +401,15 @@ namespace Mains.Views
                         var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
                         var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
                         var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
+                        var add_04_05_globes = set.add_04_05_globes;
+                        var add_04_05_globeView = add_04_05_globes.add_04_05_globeView;
 
                         // 設定されている演出の数をカウント
                         int directionCount = 0;
                         if (add_02_10_fireplace_fbxView != null) directionCount++;
                         if (add_03_19_model_airplane_fbxView != null) directionCount++;
                         if (addWallClock_PositionRootView != null) directionCount++;
+                        if (add_04_05_globeView != null) directionCount++;
 
                         // 複数設定されている場合は警告して中断
                         if (directionCount > 1)
@@ -414,12 +417,13 @@ namespace Mains.Views
                             Debug.LogWarning($"演出処理の複合は不適切な可能性があります。組み合わせが正しいか仕様を確認してください。" +
                                 $" \n add_02_10_fireplace_fbxView: [{add_02_10_fireplace_fbxView}]" +
                                 $" \n add_03_19_model_airplane_fbxView: [{add_03_19_model_airplane_fbxView}]" +
-                                $" \n addWallClock_PositionRootView: [{addWallClock_PositionRootView}]");
+                                $" \n addWallClock_PositionRootView: [{addWallClock_PositionRootView}]" +
+                                $" \n add_04_05_globeView: [{add_04_05_globeView}]");
 
                             return;
                         }
 
-                        if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null || addWallClock_PositionRootView != null)
+                        if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null || addWallClock_PositionRootView != null || add_04_05_globeView != null)
                         {
                             if (add_02_10_fireplace_fbxView != null)
                             {
@@ -432,6 +436,10 @@ namespace Mains.Views
                             else if (addWallClock_PositionRootView != null)
                             {
                                 addWallClock_PositionRootView.StopDirection();
+                            }
+                            else if (add_04_05_globeView != null)
+                            {
+                                add_04_05_globeView.StopDirection();
                             }
                         }
                     }
@@ -606,6 +614,8 @@ namespace Mains.Views
             var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
             var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
             var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
+            var add_04_05_globes = set.add_04_05_globes;
+            var add_04_05_globeView = add_04_05_globes.add_04_05_globeView;
 
             if (isPlayAddSE)
             {
@@ -622,6 +632,11 @@ namespace Mains.Views
                     var add_03_09_pigeonAnimator = addWallClock_PositionRoots.add_03_09_pigeonAnimator;
 
                     addWallClock_PositionRootView.Initialize(add_03_09_wall_clockAnimator, add_03_09_pigeonAnimator);
+                }
+                if (add_04_05_globeView != null)
+                {
+                    var add_04_05_globeAnimator = add_04_05_globes.add_04_05_globeAnimator;
+                    add_04_05_globeView.Initialize(add_04_05_globeAnimator);
                 }
             }
 
@@ -726,6 +741,8 @@ namespace Mains.Views
             var add_03_19_model_airplane_fbxView = set.add_03_19_model_airplane_fbxView;
             var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
             var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
+            var add_04_05_globes = set.add_04_05_globes;
+            var add_04_05_globeView = add_04_05_globes.add_04_05_globeView;
 
             StopPatrolTimer();
             _disposableBag.Dispose();
@@ -733,6 +750,7 @@ namespace Mains.Views
             _poltergeistViewModel?.Dispose();
             add_03_19_model_airplane_fbxView?.Dispose();
             addWallClock_PositionRootView?.Dispose();
+            add_04_05_globeView?.Dispose();
         }
 
         /// <summary>
@@ -1734,14 +1752,17 @@ namespace Mains.Views
             var intervalMaxAddSE = poltergeistTable.subSettings.laughSettings.intervalMaxAddSE;
             var addWallClock_PositionRoots = set.addWallClock_PositionRoots;
             var addWallClock_PositionRootView = addWallClock_PositionRoots.addWallClock_PositionRootView;
+            var add_04_05_globes = set.add_04_05_globes;
+            var add_04_05_globeView = add_04_05_globes.add_04_05_globeView;
 
-            if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null || addWallClock_PositionRootView != null)
+            if (add_02_10_fireplace_fbxView != null || add_03_19_model_airplane_fbxView != null || addWallClock_PositionRootView != null || add_04_05_globeView != null)
             {
                 // 設定されている演出の数をカウント
                 int directionCount = 0;
                 if (add_02_10_fireplace_fbxView != null) directionCount++;
                 if (add_03_19_model_airplane_fbxView != null) directionCount++;
                 if (addWallClock_PositionRootView != null) directionCount++;
+                if (add_04_05_globeView != null) directionCount++;
 
                 // 複数設定されている場合は警告して中断
                 if (directionCount > 1)
@@ -1749,7 +1770,8 @@ namespace Mains.Views
                     Debug.LogWarning($"演出処理の複合は不適切な可能性があります。組み合わせが正しいか仕様を確認してください。" +
                         $" \n add_02_10_fireplace_fbxView: [{add_02_10_fireplace_fbxView}]" +
                         $" \n add_03_19_model_airplane_fbxView: [{add_03_19_model_airplane_fbxView}]" +
-                        $" \n addWallClock_PositionRootView: [{addWallClock_PositionRootView}]");
+                        $" \n addWallClock_PositionRootView: [{addWallClock_PositionRootView}]" +
+                        $" \n add_04_05_globeView: [{add_04_05_globeView}]");
 
                     yield break;
                 }
@@ -1815,6 +1837,24 @@ namespace Mains.Views
                                 .AddTo(ref _disposableBag);
 
                             addWallClock_PositionRootView.PlayDirection();
+                            PlayAddSE();
+                        })
+                        .AddTo(ref _disposableBag);
+                }
+                else if (add_04_05_globeView != null)
+                {
+                    Observable.EveryUpdate()
+                        .Where(_ => _isCompletedInitialized)
+                        .Take(1)
+                        .Subscribe(_ =>
+                        {
+                            add_04_05_globeView.OnStoppedDirection.Subscribe(_ =>
+                            {
+                                _isPlayingAddSE = false;
+                            })
+                                .AddTo(ref _disposableBag);
+
+                            add_04_05_globeView.PlayDirection();
                             PlayAddSE();
                         })
                         .AddTo(ref _disposableBag);
@@ -1949,6 +1989,8 @@ namespace Mains.Views
         public SkinnedMeshRenderer airplaneRenderer;
         /// <summary>ウォールクロックポジションルートの設定</summary>
         public AddWallClock_PositionRoots addWallClock_PositionRoots;
+        /// <summary>グルーヴの設定</summary>
+        public Add_04_05_globes add_04_05_globes;
 
         /// <summary>
         /// オバケの攻撃タイプの設定
@@ -1973,6 +2015,18 @@ namespace Mains.Views
             public Animator add_03_09_wall_clockAnimator;
             /// <summary>ピジョンのアニメータコントローラ</summary>
             public Animator add_03_09_pigeonAnimator;
+        }
+
+        /// <summary>
+        /// グルーヴの設定
+        /// </summary>
+        [System.Serializable]
+        public class Add_04_05_globes
+        {
+            /// <summary>グルーヴのビュー</summary>
+            public Add_04_05_globeView add_04_05_globeView;
+            /// <summary>グルーヴのアニメータコントローラ</summary>
+            public Animator add_04_05_globeAnimator;
         }
     }
 
