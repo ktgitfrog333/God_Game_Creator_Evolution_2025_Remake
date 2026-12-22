@@ -14,6 +14,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using Universal.Commons;
+using Universal.SteamWorks;
 using Universal.Utilities;
 
 namespace Mains.Views
@@ -628,6 +629,11 @@ namespace Mains.Views
                         if (viewModel.CheckClearAndUpdateEnemyBattlePart())
                         {
                             DoSave();
+                            // 実績「⑧怖いものなし！（ハートを減らさずステージをクリアした）」を解除
+                            DoCheckFullHpClear();
+
+                            // 実績「⑩青いおばけもビックリ！（ステージに入ってN秒以内におばけを驚かせたorN秒以内にステージクリア）」を解除
+                            SteamAchievementManager.Instance?.CheckQuickStageClear();
                             viewModel.IsCompletedStageClearDirection.Where(x => x)
                                 .Take(1)
                                 .Subscribe(_ =>
@@ -646,6 +652,8 @@ namespace Mains.Views
                     if (subSettings.targetkillsRate <= midBosskillsRate)
                     {
                         DoSave();
+                        // 実績「⑧怖いものなし！（ハートを減らさずステージをクリアした）」を解除
+                        DoCheckFullHpClear();
                         viewModel.IsCompletedStageClearDirection.Where(x => x)
                             .Take(1)
                             .Subscribe(_ =>
@@ -756,6 +764,17 @@ namespace Mains.Views
         }
 
         /// <summary>
+        /// 「実績「⑧怖いものなし！（ハートを減らさずステージをクリアした）」を解除」を呼び出す
+        /// </summary>
+        private void DoCheckFullHpClear()
+        {
+            var vm = _commonPanelViewModel;
+            int currentHp = vm.PlayerHealthPoint.CurrentValue, maxHp = vm.PlayerHealthPointMaxReactive.CurrentValue;
+
+            SteamAchievementManager.Instance?.CheckFullHpClear(currentHp, maxHp);
+        }
+
+        /// <summary>
         /// クリア演出を実行
         /// </summary>
         /// <param name="gameSceneNameBack">前に戻るシーン名</param>
@@ -795,6 +814,9 @@ namespace Mains.Views
                     PlayDirectionClearAfter(gameSceneNameBack, player, fadeImageView);
                 })
                     .AddTo(ref _disposableBag);
+
+                // 実績「②お友達、みーつけた！（ゲームをクリアした）」を解除
+                SteamAchievementManager.Instance?.OnGameClear();
             }
         }
 

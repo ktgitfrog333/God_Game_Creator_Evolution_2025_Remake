@@ -23,6 +23,10 @@ namespace Mains.ViewModels
         public ReactiveProperty<int> PlayerHealthPoint => _playerModel?.PlayerPropertiesStruct.healthPoint ?? null;
         /// <summary>プレイヤーの最大HP</summary>
         public ReactiveCommand<int> PlayerHealthPointMax => _playerModel?.PlayerPropertiesStruct.healthPointMax ?? null;
+        /// <summary>プレイヤーの最大HP</summary>
+        private ReactiveProperty<int> _playerHealthPointMaxReactive = new ReactiveProperty<int>();
+        /// <summary>プレイヤーの最大HP</summary>
+        public ReactiveProperty<int> PlayerHealthPointMaxReactive => _playerHealthPointMaxReactive;
         /// <summary>恐怖値</summary>
         public ReactiveCommand<float> HorrorCount => _playerModel?.PlayerPropertiesStruct.horrorCount ?? null;
         /// <summary>恐怖値のカウントを停止中かのフラグ</summary>
@@ -147,6 +151,19 @@ namespace Mains.ViewModels
                 .Where(x => -1 < x.Item1)
                 .Select(x => x.Item2)
                 .Subscribe(x => _isStopHorrorCountMore.Execute(x))
+                .AddTo(ref _disposableBag);
+            Observable.EveryUpdate()
+                .Select(_ => PlayerHealthPointMax)
+                .Where(x => x != null)
+                .Take(1)
+                .Subscribe(x =>
+                {
+                    x.Subscribe(maxHp =>
+                    {
+                        _playerHealthPointMaxReactive.Value = maxHp;
+                    })
+                    .AddTo(ref _disposableBag);
+                })
                 .AddTo(ref _disposableBag);
         }
 

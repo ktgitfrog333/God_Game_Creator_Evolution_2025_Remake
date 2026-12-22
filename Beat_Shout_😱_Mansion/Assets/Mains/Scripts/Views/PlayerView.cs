@@ -17,6 +17,7 @@ using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Universal.Commons;
+using Universal.SteamWorks;
 using Universal.Utilities;
 
 namespace Mains.Views
@@ -411,6 +412,8 @@ namespace Mains.Views
                     System.IDisposable volumeLevelReactiveDisposable = null;
                     System.IDisposable interactionPartDisposable = null;
                     Camera mainCamera = null;
+                    // 実績解除用のステージ開始タイマー起動済みフラグ（⑩）
+                    ReactiveProperty<bool> isOnlyOnStageStart = new ReactiveProperty<bool>();
                     interactionPartDisposable = x.Pairwise()
                         .Subscribe(part =>
                         {
@@ -516,6 +519,14 @@ namespace Mains.Views
                                         if (!isStopHorrorCount)
                                         {
                                             _playerViewModel.AddHorrorCount(1f * Time.deltaTime);
+                                        }
+
+                                        if (!isOnlyOnStageStart.CurrentValue)
+                                        {
+                                            isOnlyOnStageStart.Value = true;
+
+                                            // 実績「⑩青いおばけもビックリ！（ステージに入ってN秒以内におばけを驚かせたorN秒以内にステージクリア）」を解除
+                                            SteamAchievementManager.Instance?.OnStageStart();
                                         }
                                     })
                                     .AddTo(ref _disposableBag);
@@ -952,11 +963,20 @@ namespace Mains.Views
                                 {
                                     // 恐怖値が減少（≒正気度を回復）
                                     _playerViewModel.AddHorrorCount(shoutUpHorrorCount * -1f);
+
+                                    // 実績「④かくれんぼ、サイキョー！（連続5回、シャウトでおばけを見つけた）」を解除
+                                    SteamAchievementManager.Instance?.AddHideAndSeekSuccess();
+
+                                    // 実績「⑩青いおばけもビックリ！（ステージに入ってN秒以内におばけを驚かせたorN秒以内にステージクリア）」を解除
+                                    SteamAchievementManager.Instance?.CheckQuickGhostDiscovery();
                                 }
                                 else
                                 {
                                     // 恐怖値が増加（≒正気度を消失）
                                     _playerViewModel.AddHorrorCount(shoutDownHorrorCount * 1f);
+
+                                    // 実績「④かくれんぼ、サイキョー！（連続5回、シャウトでおばけを見つけた）」を解除（※カウントリセット）
+                                    SteamAchievementManager.Instance?.ResetHideAndSeekStreak();
                                 }
 
                             })
@@ -976,6 +996,42 @@ namespace Mains.Views
 
                             break;
                     }
+                })
+                .AddTo(ref _disposableBag);
+
+            // シャウト成功の場合、一定時間恐怖値の減少を止める_実績用
+            ReactiveProperty<bool> isStopHorrorCountSteamAchievementManager = new ReactiveProperty<bool>();
+
+            // 実績解除用にシャウト入力を監視（③）
+            dbLevel.Where(x => (_playerViewModel.InteractionPart.CurrentValue.Equals(InteractionPart.Search) || _playerViewModel.InteractionPart.CurrentValue.Equals(InteractionPart.ShoutChance)) &&
+                シャウトチャンスパートの共通パラメータ管理用テーブル.シャウト達成デシベル <= x &&
+                !isStopHorrorCountSteamAchievementManager.Value)
+                .Subscribe(async _ =>
+                {
+                    isStopHorrorCountSteamAchievementManager.Value = true;
+
+                    int time = (int)(シャウトチャンスパートの共通パラメータ管理用テーブル.恐怖値のカウント停止時間_実績用 * 1000f);
+
+                    // 実績「③シャウト！シャウト！シャウト！（シャウト回数が50回に到達したとき）」を解除
+                    SteamAchievementManager.Instance?.AddShoutCount();
+
+                    await Task.Delay(time);
+
+                    isStopHorrorCountSteamAchievementManager.Value = false;
+                })
+                .AddTo(ref _disposableBag);
+
+            // 実績解除用にシャウト入力を監視（⑦）
+            dbLevel.Where(x => (_playerViewModel.InteractionPart.CurrentValue.Equals(InteractionPart.Search) || _playerViewModel.InteractionPart.CurrentValue.Equals(InteractionPart.ShoutChance)) &&
+                シャウトチャンスパートの共通パラメータ管理用テーブル.シャウト達成デシベル_実績用 < x)
+                .Take(1)
+                .Subscribe(dbLevel =>
+                {
+                    var shoutValue = dbLevel;
+                    var maxValue = シャウトチャンスパートの共通パラメータ管理用テーブル.シャウト達成デシベル_実績用;
+
+                    // 実績「⑦ぎゃ〜〜〜！（最大値を越えるシャウトを行った）」を解除
+                    SteamAchievementManager.Instance?.CheckShoutMaxOver(shoutValue, maxValue);
                 })
                 .AddTo(ref _disposableBag);
 

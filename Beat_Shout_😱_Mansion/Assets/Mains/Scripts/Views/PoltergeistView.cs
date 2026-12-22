@@ -10,6 +10,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using UnityEngine;
+using Universal.SteamWorks;
 
 namespace Mains.Views
 {
@@ -868,16 +869,25 @@ namespace Mains.Views
         /// </remarks>
         public void BeginTransactionGhostInStaticObjectStruct()
         {
+            // 実績解除: ResetRhythmBadCount 呼び出し
+            void DoResetRhythmBadCount()
+            {
+                // 実績「⑤ノリノリビート！（1度もミスをせずにリズムパートをクリア）」を解除（※カウントリセット）
+                SteamAchievementManager.Instance?.ResetRhythmBadCount();
+            }
+
             var viewModel = _poltergeistViewModel;
             var api = _script_XyloApi;
             switch (viewModel.EnemyBattlePart)
             {
                 case EnemyBattlePart.Normal:
                     _script_XyloApi.ChangeBgmB();
+                    DoResetRhythmBadCount();
 
                     break;
                 case EnemyBattlePart.MidBoss:
                     _script_XyloApi.ChangeBgmC();
+                    DoResetRhythmBadCount();
 
                     break;
                 case EnemyBattlePart.Tutorial:
@@ -1161,15 +1171,35 @@ namespace Mains.Views
         /// <param name="viewModel">ビューモデル</param>
         private void CommitTransactionGhostInStaticObjectStruct(PoltergeistViewModel viewModel)
         {
+            // 実績解除: OnRhythmPartClear 呼び出し
+            void DoOnRhythmPartClear()
+            {
+                // 実績「⑤ノリノリビート！（1度もミスをせずにリズムパートをクリア）」を解除
+                SteamAchievementManager.Instance?.OnRhythmPartClear();
+            }
+
+            // 実績解除: RegisterDefeatedGhostType 呼び出し
+            void DoRegisterDefeatedGhostType(string ghostTypeId, int totalGhostTypes)
+            {
+                // 実績「⑨ねないおばけ、だれだ？（全種類のおばけを退治した）」を解除
+                SteamAchievementManager.Instance?.RegisterDefeatedGhostType(ghostTypeId, totalGhostTypes);
+            }
+
             var transactionGhostStruct = viewModel.TransactionGhostInStaticObjectStruct;
             var enemyBattlePart = viewModel.EnemyBattlePart;
-            var subSettings = poltergeistTable.subSettings;
+            var table = poltergeistTable;
+            var subSettings = table.subSettings;
+            var tmpGhostInStaticObjectStruct = ghostInStaticObjectStruct;
+            string ghostTypeId = $"{tmpGhostInStaticObjectStruct.ghostModelType}";
+            int totalGhostTypes = table.totalGhostTypes;
             switch (enemyBattlePart)
             {
                 case EnemyBattlePart.Normal:
                     if (transactionGhostStruct.membersCount < 1)
                     {
+                        DoRegisterDefeatedGhostType(ghostTypeId, totalGhostTypes);
                         ExitGhost();
+                        DoOnRhythmPartClear();
                     }
                     else
                     {
@@ -1181,7 +1211,9 @@ namespace Mains.Views
                     float midBosskillsRate = viewModel.MidBosskillsRate;
                     if (subSettings.targetkillsRate <= midBosskillsRate)
                     {
+                        DoRegisterDefeatedGhostType(ghostTypeId, totalGhostTypes);
                         ExitGhost();
+                        DoOnRhythmPartClear();
                     }
                     else
                     {
@@ -1190,6 +1222,7 @@ namespace Mains.Views
 
                     break;
                 case EnemyBattlePart.Tutorial:
+                    DoRegisterDefeatedGhostType(ghostTypeId, totalGhostTypes);
                     // チュートリアルパートでは強制的に空室化する
                     ExitGhost();
 
