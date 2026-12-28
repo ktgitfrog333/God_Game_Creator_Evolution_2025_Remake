@@ -3,11 +3,16 @@ guid: d0f9e1bdb4175eb4fa07a90c96f2b632
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_12_cushion
+    second: {fileID: 2100000, guid: 54b338e77986f0e4f9cb8bec57e3909f, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

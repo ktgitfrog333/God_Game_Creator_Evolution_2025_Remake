@@ -3,11 +3,21 @@ guid: 327380df8b45eb0458e34694d0b90624
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_05_globe_earth
+    second: {fileID: 2100000, guid: e398dff1aa4c51943a307e95626a4a79, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_05_globe_frame
+    second: {fileID: 2100000, guid: 50ff00703a0a96343948692105601552, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

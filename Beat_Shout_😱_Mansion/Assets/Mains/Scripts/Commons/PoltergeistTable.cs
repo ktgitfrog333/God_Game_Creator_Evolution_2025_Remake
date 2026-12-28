@@ -24,6 +24,8 @@ namespace Mains.Commons
         public Transform missileTempoSpawnerPrefab;
         [Tooltip("Assets/Mains/Prefabs/Level/DynamicObjects/SearchParts/MissGhostEscape.prefabをセットしておく。")]
         public Transform missGhostEscapePrefab;
+        [Tooltip("オバケの種類数（⑨ねないおばけ、だれだ？（全種類のおばけを退治した））")]
+        public int totalGhostTypes = 6;
         /// <summary>ポルターガイストの発生位置</summary>
         public PoltergeistTableSubSettings subSettings;
 

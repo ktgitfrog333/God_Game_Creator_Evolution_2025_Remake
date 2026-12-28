@@ -13,6 +13,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Universal.Commons;
+using Universal.SteamWorks;
 using Universal.Utilities;
 
 namespace Selects.Views
@@ -462,6 +463,9 @@ namespace Selects.Views
 
                                     utility.SaveDatasJsonOfUserBean(ConstResorcesNames.USER_DATA, _userBean);
                                     viewModel.IsLockUserBeanCommand.Execute(false);
+
+                                    // 実績「①おばけ退治、スタート！（チュートリアルをクリアした）」を解除
+                                    SteamAchievementManager.Instance?.OnTutorialClear();
 
                                     break;
                             }

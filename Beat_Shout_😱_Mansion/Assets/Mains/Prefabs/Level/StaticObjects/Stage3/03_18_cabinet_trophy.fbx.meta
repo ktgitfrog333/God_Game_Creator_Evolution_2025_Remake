@@ -3,11 +3,31 @@ guid: b51ff70c0ceea5b47ae0835524832253
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_18_cabinet
+    second: {fileID: 2100000, guid: d2a2df75093ebcd409ce42703637a8ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 03_18_trophy
+    second: {fileID: 2100000, guid: 30b8e269c3d9b8045a6bc06246d8d43e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cabinet
+    second: {fileID: 2100000, guid: d2a2df75093ebcd409ce42703637a8ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trophy
+    second: {fileID: 2100000, guid: 30b8e269c3d9b8045a6bc06246d8d43e, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

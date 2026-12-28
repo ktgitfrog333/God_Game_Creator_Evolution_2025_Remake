@@ -3,11 +3,41 @@ guid: d44917b702632be4185574f889046d4c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_ceiling
+    second: {fileID: 2100000, guid: 95d087b4f4ce57247a8173ccba38cf14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 00_paneling
+    second: {fileID: 2100000, guid: 58696f81c45d79a49beac889130f18a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 01_wall
+    second: {fileID: 2100000, guid: 469ef4782fca2ed459054b6088b622e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_molding
+    second: {fileID: 2100000, guid: 2b48946a64108324390bb7d92b7689ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_wall
+    second: {fileID: 2100000, guid: 72b5c2003488c1c4194ece14a1ab1c3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dark brown
+    second: {fileID: 2100000, guid: 94c5a8deb2680cc4d864e231fe099b97, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

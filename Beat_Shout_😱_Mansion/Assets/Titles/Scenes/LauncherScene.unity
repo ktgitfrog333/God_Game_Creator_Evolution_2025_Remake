@@ -491,6 +491,8 @@ MonoBehaviour:
   viewModel: {fileID: 11400000, guid: a008a255a46f8a841b85b635f3ecce6a, type: 2}
   commandButton: {fileID: 274793737}
   loadSceneName: TitlePrevScene
+  isWaitDirection: 0
+  fadeImageView: {fileID: 0}
 --- !u!1 &378542522
 GameObject:
   m_ObjectHideFlags: 0
@@ -791,6 +793,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 479642930}
   m_CullTransparentMesh: 1
+--- !u!1 &582934016
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 582934018}
+  - component: {fileID: 582934017}
+  m_Layer: 0
+  m_Name: SteamAchievementManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &582934017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 582934016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a79fd2f64b0b944cb3971bcdbb43d34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  achievementTable: {fileID: 11400000, guid: b5c7426367c4d09469649d1a331ba207, type: 2}
+  quickGhostDiscoveryTime: 10
+  quickStageClearTime: 180
+--- !u!4 &582934018
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 582934016}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &657537774
 GameObject:
   m_ObjectHideFlags: 0
@@ -940,6 +989,8 @@ MonoBehaviour:
   viewModel: {fileID: 11400000, guid: a008a255a46f8a841b85b635f3ecce6a, type: 2}
   commandButton: {fileID: 657537776}
   loadSceneName: LauncherScene
+  isWaitDirection: 0
+  fadeImageView: {fileID: 0}
 --- !u!1 &669146517
 GameObject:
   m_ObjectHideFlags: 0
@@ -3095,3 +3146,4 @@ SceneRoots:
   - {fileID: 1205241439}
   - {fileID: 1729350579}
   - {fileID: 378542525}
+  - {fileID: 582934018}

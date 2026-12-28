@@ -7,12 +7,22 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: 04_10_houseplant3
+    second: {fileID: 2100000, guid: ee4dff85a30d07445a218bc0e4951e49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_10_houseplant3_leaf
+    second: {fileID: 2100000, guid: 56c34a4c60c52494eb6ebf3d80076dc0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: ivy
     second: {fileID: 2100000, guid: 8ffa1a135e6c4c44098bd5053d75be6e, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

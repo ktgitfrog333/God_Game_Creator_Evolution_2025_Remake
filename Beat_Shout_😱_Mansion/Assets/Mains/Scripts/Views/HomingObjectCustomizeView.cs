@@ -5,6 +5,7 @@ using R3;
 using R3.Triggers;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using Universal.SteamWorks;
 
 namespace Mains.Views
 {
@@ -96,6 +97,9 @@ namespace Mains.Views
                     DoSubtractionTransactionGhostInStaticObjectStruct(_viewModel);
                     DoSetOnNoteSuccessful(_viewModel);
                     _script_XyloApi.PlayHitSuccess3(notesType);
+
+                    // 実績「⑥おばけなんていないさ！（累計100匹のおばけを退治した）」を解除
+                    SteamAchievementManager.Instance?.AddEnemyKill();
                 })
                 .AddTo(ref _disposableBag);
             _script_XyloApi.IsFailedReactive.Where(x => x &&
@@ -105,6 +109,9 @@ namespace Mains.Views
                     ShowUIPanelAtObjectPosition(badPanelPrefab, canvasTransform, badParticleSysPrefab, _script_XyloApi.NoteTransform, trans);
                     _script_XyloApi.PlayHitMiss3();
                     DoSetOnNoteFailed(_viewModel);
+
+                    // 実績「⑤ノリノリビート！（1度もミスをせずにリズムパートをクリア）」を解除（※カウントアップ）
+                    SteamAchievementManager.Instance?.AddRhythmBadCount();
                 })
                 .AddTo(ref _disposableBag);
             _script_XyloApi.IsFailedReactive.Where(_ => gameObject.activeSelf)

@@ -3133,6 +3133,7 @@ MonoBehaviour:
   BGM_A_Sw: 0
   BGM_B_Sw: 0
   BGM_C_Sw: 0
+  bGMPartControllerPresenter: {fileID: 0}
 --- !u!4 &1730013434
 Transform:
   m_ObjectHideFlags: 0

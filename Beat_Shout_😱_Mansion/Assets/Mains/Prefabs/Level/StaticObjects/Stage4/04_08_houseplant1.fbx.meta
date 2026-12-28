@@ -3,11 +3,21 @@ guid: 12e7d8e44e0a2f7418c7e6bb6a49d46a
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_08_houseplant1
+    second: {fileID: 2100000, guid: 24aa5ecd931f646429123cd0bd7468db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_08_houseplant1_leaf
+    second: {fileID: 2100000, guid: c6bc43f577b34964b95f496d2c4d7c54, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

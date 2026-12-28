@@ -8,6 +8,7 @@ using System.Threading;
 using UnityEngine;
 using Universal.Commons;
 using Universal.Utilities;
+using Universal.SteamWorks;
 
 namespace Selects.Views
 {
@@ -69,7 +70,12 @@ namespace Selects.Views
             }
 
             if (TutorialConditionEvaluator.ShouldRunStage1Guide(_userBean))
+            {
                 await RunStage1GuideTutorialAsync(token);
+
+                // 実績「①おばけ退治、スタート！（チュートリアルをクリアした）」を解除
+                SteamAchievementManager.Instance?.OnTutorialClear();
+            }
 
             if (TutorialConditionEvaluator.ShouldRunShoutNoteGuide(_userBean))
             {

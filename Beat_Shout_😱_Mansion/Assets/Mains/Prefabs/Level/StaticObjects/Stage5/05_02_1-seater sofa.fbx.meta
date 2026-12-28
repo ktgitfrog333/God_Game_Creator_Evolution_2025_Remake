@@ -3,11 +3,16 @@ guid: 774c05c3d2feae54e92553387d2d4562
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 05_02_1-seater sofa
+    second: {fileID: 2100000, guid: f8bf6c40eec833445a2b6373a389016a, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4

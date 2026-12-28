@@ -3,11 +3,16 @@ guid: fa59266ff8580614aae697e310a0939a
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 04_02_thick book
+    second: {fileID: 2100000, guid: 7a5bc9bd33c7ee34898b712f2ebe5483, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
